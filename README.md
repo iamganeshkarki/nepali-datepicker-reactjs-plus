@@ -4,6 +4,9 @@
 
 This package is a fork based on [nepali-datepicker-reactjs](https://www.npmjs.com/package/nepali-datepicker-reactjs) v1.1.9 by [Puncoz Nepal](https://github.com/puncoz-official/nepali-datepicker-reactjs), distributed under the original MIT license terms (see [LICENSE](./LICENSE)).
 
+- **This fork's source:** [github.com/iamganeshkarki/nepali-datepicker-reactjs-plus](https://github.com/iamganeshkarki/nepali-datepicker-reactjs-plus)
+- **Maintained by:** [iamganeshkarki](https://github.com/iamganeshkarki)
+
 ## What's different from upstream
 
 - **Restyled default theme** — indigo accent, bordered/shadowed popup, styled input out of the box, automatic dark mode via `prefers-color-scheme`.

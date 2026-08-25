@@ -22,8 +22,14 @@
         }
     ],
     "license": "MIT",
-    "repository": "",
-    "homepage": "",
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/iamganeshkarki/nepali-datepicker-reactjs-plus.git"
+    },
+    "bugs": {
+        "url": "https://github.com/iamganeshkarki/nepali-datepicker-reactjs-plus/issues"
+    },
+    "homepage": "https://github.com/iamganeshkarki/nepali-datepicker-reactjs-plus#readme",
     "main": "dist/index.js",
     "module": "dist/index.modern.js",
     "style": "src/NepaliDatePicker.scss",

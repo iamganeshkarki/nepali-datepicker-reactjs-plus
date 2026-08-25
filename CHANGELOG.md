@@ -2,7 +2,12 @@
 
 All notable changes to this package are documented here.
 
-## [1.1.0] - Unreleased
+## [1.1.1] - Unreleased
+
+### Fixed
+- `repository` / `homepage` / `bugs` fields in `package.json` were blank, so npm and the README gave no way back to this fork's actual source or maintainer — only to the upstream project. Now point to [github.com/iamganeshkarki/nepali-datepicker-reactjs-plus](https://github.com/iamganeshkarki/nepali-datepicker-reactjs-plus).
+
+## [1.1.0] - 2026-08-25
 
 ### Fixed
 - Month and year dropdowns could both be open at the same time — opening one now closes the other.

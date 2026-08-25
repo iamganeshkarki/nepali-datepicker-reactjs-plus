@@ -1,0 +1,107 @@
+/* ---------- Nepali (BS) date picker theme ---------- */
+/* Drop this after "nepali-datepicker-reactjs-plus/dist/index.css" to
+   restyle the popup calendar. Wrap your <NepaliDatePicker> in a container
+   with class "ndp-field" (or edit the selectors below to match your own). */
+
+.ndp-field {
+  position: relative;
+  z-index: 5;
+}
+
+.ndp-field .form-input {
+  width: 100%;
+  box-sizing: border-box;
+  cursor: pointer;
+  padding: 8px 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  font-size: 14px;
+  color: #111827;
+  background: #ffffff;
+  /* Some WebKit builds paint readOnly inputs with native OS chrome that
+     ignores `background` unless appearance is turned off. */
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+.ndp-field .form-input:focus {
+  outline: none;
+  border-color: #4f46e5;
+  box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.15);
+}
+
+.ndp-field .form-input:disabled {
+  color: #9ca3af;
+  background: #f3f4f6;
+  cursor: not-allowed;
+}
+
+/* The library's default popup is plain white with only a faint shadow.
+   Give it a real border/shadow so it reads as a floating popup. */
+.ndp-field .calender {
+  z-index: 10 !important;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+  color: #374151 !important;
+  width: 320px;
+}
+
+.ndp-field .calender .calendar-controller .control.month,
+.ndp-field .calender .calendar-controller .control.year {
+  border-color: #e5e7eb;
+}
+
+.ndp-field .calender .calendar-controller .control .drop-down {
+  border: 1px solid #e5e7eb;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+}
+
+.ndp-field .calender td.month-day.today {
+  color: #111827 !important;
+}
+
+.ndp-field .calender td.month-day.today::before {
+  background-color: #4f46e5;
+}
+
+.ndp-field .calender td.month-day.selected::after {
+  background: #4f46e5;
+}
+
+.ndp-field .calender td.month-day.disabled {
+  color: #9ca3af !important;
+}
+
+/* Optional: automatically follow the OS dark mode setting. */
+@media (prefers-color-scheme: dark) {
+  .ndp-field .form-input {
+    color: #f3f4f6;
+    background: #1f2937;
+    border-color: #374151;
+  }
+
+  .ndp-field .form-input:disabled {
+    color: #6b7280;
+    background: #111827;
+  }
+
+  .ndp-field .calender {
+    background: #1f2937;
+    border-color: #374151;
+    color: #d1d5db !important;
+  }
+
+  .ndp-field .calender td.month-day.today {
+    color: #f3f4f6 !important;
+  }
+
+  .ndp-field .calender td.month-day.disabled {
+    color: #6b7280 !important;
+  }
+}
+
+.ndp-field-disabled {
+  pointer-events: none;
+  opacity: 0.55;
+}

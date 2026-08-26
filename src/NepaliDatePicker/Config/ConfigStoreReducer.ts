@@ -26,7 +26,7 @@ export const initialState = (minYear?: number, maxYear?: number, minDate?: strin
     }
 }
 
-const ConfigReducer = (state: ConfigState = initialState(), action: ConfigAction): ConfigState => {
+const ConfigReducer = (state: ConfigState, action: ConfigAction): ConfigState => {
     if (action.type === SET_CONFIG) {
         return { ...state, [action.key]: action.value }
     }

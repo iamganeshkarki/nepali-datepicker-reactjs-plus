@@ -5,7 +5,7 @@ import translations from "./translations"
 const useTrans = (currentLocale: localeType) => {
     return {
         trans: (key: string, locale?: localeType) => {
-            if (!translations.hasOwnProperty(key)) {
+            if (!Object.prototype.hasOwnProperty.call(translations, key)) {
                 return key
             }
 

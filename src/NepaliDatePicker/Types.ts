@@ -56,6 +56,19 @@ export interface NepaliDatePickerProps {
     todayIfEmpty?: boolean
 }
 
+export interface SplittedDate {
+    year: number
+    month: number
+    day: number
+}
+
+export type YearMonthDate = SplittedDate
+
+export interface YearMonth {
+    year: number
+    month: number
+}
+
 export interface NepaliDatepickerEvents {
     change: (value: string) => void
     yearSelect?: (year: number) => void
@@ -84,17 +97,4 @@ export const parsedDateInitialValue: ParsedDate = {
     firstAdDayInBSMonth: new Date(),
     numberOfDaysInBSMonth: 0,
     weekDay: 0,
-}
-
-export interface SplittedDate {
-    year: number
-    month: number
-    day: number
-}
-
-export type YearMonthDate = SplittedDate
-
-export interface YearMonth {
-    year: number
-    month: number
 }

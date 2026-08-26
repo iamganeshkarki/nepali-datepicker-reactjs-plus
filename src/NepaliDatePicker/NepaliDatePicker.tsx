@@ -3,7 +3,7 @@ import React, { FunctionComponent, useCallback, useEffect, useLayoutEffect, useR
 import { Calender } from "./Calender"
 import { useConfig } from "./Config"
 import { useTrans } from "./Locale"
-import { ENGLISH, INepaliDatePicker, localeType, NepaliDatepickerEvents } from "./Types"
+import { ENGLISH, INepaliDatePicker, localeType, NepaliDatepickerEvents, SplittedDate } from "./Types"
 import { childOf, executionDelegation, stitchDate } from "./Utils/common"
 
 const NepaliDatePicker: FunctionComponent<INepaliDatePicker> = (props) => {
@@ -19,9 +19,10 @@ const NepaliDatePicker: FunctionComponent<INepaliDatePicker> = (props) => {
     const { numberTrans, trans } = useTrans(getConfig<localeType>("currentLocale"))
 
     const toEnglish = useCallback((val: string): string => numberTrans(val, ENGLISH), [])
-    const returnDateValue = useCallback((val: string): string => numberTrans(val, options.valueLocale), [
-        options.valueLocale,
-    ])
+    const returnDateValue = useCallback(
+        (val: string): string => numberTrans(val, options.valueLocale),
+        [options.valueLocale],
+    )
 
     useEffect(() => {
         setConfig("currentLocale", options.calenderLocale)
@@ -109,7 +110,7 @@ const NepaliDatePicker: FunctionComponent<INepaliDatePicker> = (props) => {
     )
 
     const handleOnDaySelect = useCallback(
-        (selectedDate) => {
+        (selectedDate: SplittedDate) => {
             executionDelegation(
                 () => {
                     if (options.closeOnSelect) {

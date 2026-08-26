@@ -146,7 +146,7 @@ const Calender: FunctionComponent<CalenderProps> = ({ value, events }) => {
     }, [])
 
     const onYearSelectHandler = useCallback(
-        (year) => {
+        (year: number) => {
             executionDelegation(
                 () => {
                     setCalenderDate(
@@ -170,7 +170,7 @@ const Calender: FunctionComponent<CalenderProps> = ({ value, events }) => {
     )
 
     const onMonthSelectHandler = useCallback(
-        (month) => {
+        (month: number) => {
             executionDelegation(
                 () => {
                     setCalenderDate(
@@ -185,7 +185,7 @@ const Calender: FunctionComponent<CalenderProps> = ({ value, events }) => {
                 },
                 () => {
                     if (events.monthSelect) {
-                        events.monthSelect(month)
+                        events.monthSelect({ year: calenderDate.bsYear, month })
                     }
                 },
             )

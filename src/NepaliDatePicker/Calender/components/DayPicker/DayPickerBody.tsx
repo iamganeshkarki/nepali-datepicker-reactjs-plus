@@ -53,7 +53,7 @@ const DayPickerBody: FunctionComponent<DayPickerBodyProps> = ({ selectedDate, ca
     const maxDateBS = getConfig<SplittedDate | null>("maxDateBS")
 
     const getDayInfo = useCallback(
-        (weekNum, weekDayNum): DayInfo => {
+        (weekNum: number, weekDayNum: number): DayInfo => {
             let day = weekNum * 7 + weekDayNum - date.firstAdDayInBSMonth.getDay()
             const month = date.bsMonth
             const year = date.bsYear

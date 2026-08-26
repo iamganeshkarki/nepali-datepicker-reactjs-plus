@@ -29,12 +29,10 @@ const YearPicker: FunctionComponent<YearPickerProps> = ({ date, onSelect, isOpen
         (): OptionType[] =>
             range(getConfig("minYear"), getConfig("maxYear"))
                 .reverse()
-                .map(
-                    (year: number): OptionType => ({
-                        label: numberTrans(year),
-                        value: year,
-                    }),
-                ),
+                .map((year: number): OptionType => ({
+                    label: numberTrans(year),
+                    value: year,
+                })),
         [],
     )
 

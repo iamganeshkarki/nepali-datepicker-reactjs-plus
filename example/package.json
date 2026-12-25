@@ -1,5 +1,5 @@
 {
-  "name": "nepali-datepicker-reactjs-example",
+  "name": "nepali-datepicker-reactjs-plus-example",
   "homepage": ".",
   "version": "0.0.0",
   "private": true,
@@ -10,6 +10,7 @@
     "eject": "node ./node_modules/react-scripts/bin/react-scripts.js eject"
   },
   "dependencies": {
+    "@testing-library/dom": "link:../node_modules/@testing-library/dom",
     "@testing-library/jest-dom": "link:../node_modules/@testing-library/jest-dom",
     "@testing-library/react": "link:../node_modules/@testing-library/react",
     "@testing-library/user-event": "link:../node_modules/@testing-library/user-event",
@@ -17,10 +18,9 @@
     "@types/node": "link:../node_modules/@types/node",
     "@types/react": "link:../node_modules/@types/react",
     "@types/react-dom": "link:../node_modules/@types/react-dom",
-    "bootstrap": "^4.5.0",
-    "nepali-datepicker-reactjs": "^1.1.9",
-    "react": "^18.2.0",
-    "react-dom": "^18.2.0",
+    "nepali-datepicker-reactjs-plus": "link:..",
+    "react": "link:../node_modules/react",
+    "react-dom": "link:../node_modules/react-dom",
     "react-scripts": "^5.0.1",
     "typescript": "link:../node_modules/typescript"
   },

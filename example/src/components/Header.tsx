@@ -2,11 +2,13 @@ import React, { FunctionComponent } from "react"
 import logo from "./../logo.svg"
 
 const Header: FunctionComponent = () => (
-    <div className="py-5 text-center">
-        <img className="d-block mx-auto mb-4" src={logo} alt="nepali-date-picker" width="72" height="72" />
-        <h2>Nepali DatePicker</h2>
-        <p className="lead">Nepali Datepicker (Bikram Sambat) as a ReactJS component</p>
-    </div>
+    <header className="header">
+        <img src={logo} alt="" width="56" height="56" />
+        <div>
+            <h1>Nepali Datepicker Plus</h1>
+            <p>Bikram Sambat date and date range pickers for React.</p>
+        </div>
+    </header>
 )
 
 export default Header

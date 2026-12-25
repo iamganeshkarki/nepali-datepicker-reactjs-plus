@@ -2,7 +2,7 @@
 
 All notable changes to this package are documented here.
 
-## [2.0.0] - Unreleased
+## [2.0.0] - 2026-12-25
 
 ### Added
 - `NepaliDateRangePicker`: picks a start and end date, with two months side by side on wide screens, quick ranges (including Nepal's fiscal year or your own) and `maxDays`.

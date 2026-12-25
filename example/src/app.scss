@@ -1,2 +1,114 @@
-@import "~bootstrap/scss/bootstrap";
-@import "~nepali-datepicker-reactjs/dist/index.css";
+body {
+    margin: 0;
+}
+
+.page {
+    background: #f4f5f8;
+    color: #1e2026;
+    font-family: system-ui, "Noto Sans Devanagari", sans-serif;
+    min-height: 100vh;
+    padding: 40px 16px 80px;
+}
+
+.page--dark {
+    background: #17181d;
+    color: #f0f0f2;
+    color-scheme: dark;
+}
+
+.page > * {
+    margin-left: auto;
+    margin-right: auto;
+    max-width: 1080px;
+}
+
+.page h1 {
+    margin: 0;
+}
+
+.page a {
+    color: inherit;
+}
+
+.page footer {
+    font-size: 14px;
+    margin-top: 40px;
+}
+
+.header {
+    align-items: center;
+    display: flex;
+    gap: 16px;
+}
+
+.header p {
+    margin: 4px 0 0;
+}
+
+.page > p {
+    margin-bottom: 16px;
+    margin-top: 0;
+}
+
+.page > p kbd {
+    border: 1px solid currentColor;
+    border-radius: 5px;
+    font: inherit;
+    font-size: 13px;
+    padding: 0 6px;
+}
+
+.switches {
+    display: flex;
+    gap: 16px;
+    margin-bottom: 24px;
+    margin-top: 24px;
+}
+
+.switches label {
+    align-items: center;
+    display: flex;
+    font-size: 14px;
+    gap: 8px;
+}
+
+.cards {
+    align-items: start;
+    display: grid;
+    gap: 16px;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr));
+}
+
+.card {
+    background: #fff;
+    border-radius: 14px;
+    padding: 20px;
+}
+
+.page--dark .card {
+    background: #202127;
+}
+
+.card h2 {
+    font-size: 17px;
+    margin: 0;
+}
+
+.card p {
+    font-size: 14px;
+    margin: 4px 0 14px;
+}
+
+.card output {
+    display: block;
+    font-size: 13px;
+    margin-top: 12px;
+}
+
+.green {
+    --ndp-primary: #1f7a4d;
+}
+
+.page--dark .green {
+    --ndp-primary: #62c99a;
+}

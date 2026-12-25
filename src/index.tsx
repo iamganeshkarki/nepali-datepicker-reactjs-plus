@@ -1,1 +1,1 @@
-export { default as NepaliDatePicker } from "./NepaliDatePicker"
+export * from "./NepaliDatePicker"

@@ -1,46 +1,18 @@
-import React, { FunctionComponent, useMemo } from "react"
 import "../NepaliDatePicker.scss"
-import { ConfigProvider } from "./Config"
-import NepaliDatePicker from "./NepaliDatePicker"
-import { ENGLISH, INepaliDatePicker, NEPALI, NepaliDatePickerProps } from "./Types"
 
-const NepaliDatePickerWrapper: FunctionComponent<NepaliDatePickerProps> = (props) => {
-    const {
-        className = "",
-        inputClassName = "",
-        value = "",
-        onChange = () => null,
-        onSelect = () => null,
-        options,
-        todayIfEmpty = false,
-    } = props
-
-    const calenderOptions = useMemo(
-        () => ({
-            closeOnSelect: true,
-            calenderLocale: NEPALI,
-            valueLocale: ENGLISH,
-            ...options,
-        }),
-        [options],
-    )
-
-    return (
-        <ConfigProvider maxYear={props.maxYear} minYear={props.minYear} minDate={props.minDate} maxDate={props.maxDate}>
-            <NepaliDatePicker
-                {...({
-                    ...props,
-                    className,
-                    inputClassName,
-                    value,
-                    onChange,
-                    onSelect,
-                    todayIfEmpty,
-                    options: calenderOptions,
-                } as INepaliDatePicker)}
-            />
-        </ConfigProvider>
-    )
-}
-
-export default NepaliDatePickerWrapper
+export { default as NepaliDatePicker } from "./NepaliDatePicker"
+export { default as NepaliDateRangePicker } from "./NepaliDateRangePicker"
+export { adToBs, bsToAd, getDaysInBsMonth } from "./core/bikramSambat"
+export { formatBs } from "./core/locale"
+export { defaultRangePresets } from "./core/presets"
+export type {
+    DateDetails,
+    DateRange,
+    DateRangeDetails,
+    Holiday,
+    NepaliDatePickerOptions,
+    NepaliDatePickerProps,
+    NepaliDatePickerTheme,
+    NepaliDateRangePickerProps,
+    RangePreset,
+} from "./Types"
